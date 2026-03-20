@@ -1,0 +1,14 @@
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\bin\Release\net10.0-windows\win-x64\HizGostergesi.exe
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\bin\Release\net10.0-windows\win-x64\HizGostergesi.deps.json
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\bin\Release\net10.0-windows\win-x64\HizGostergesi.runtimeconfig.json
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\bin\Release\net10.0-windows\win-x64\HizGostergesi.dll
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\bin\Release\net10.0-windows\win-x64\HizGostergesi.pdb
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.AssemblyInfoInputs.cache
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.AssemblyInfo.cs
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.csproj.CoreCompileInputs.cache
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.dll
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\refint\HizGostergesi.dll
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.pdb
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\HizGostergesi.genruntimeconfig.cache
+C:\Users\iampr\.gemini\antigravity\scratch\HizGostergesi\obj\Release\net10.0-windows\win-x64\ref\HizGostergesi.dll
